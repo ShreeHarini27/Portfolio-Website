@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Harini A. - Portfolio</title>
+    <!-- Use Tailwind CSS for a modern, responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Apply a custom font-family to the entire body */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a202c; /* Dark background for a sleek look */
+            color: #e2e8f0; /* Light text for contrast */
+            line-height: 1.6;
+        }
+
+        /* Custom scrollbar for a polished look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #2d3748;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4a5568;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a0aec0;
+        }
+
+        /* Custom animation for sections fading in */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="bg-gray-900 shadow-lg py-4 fixed top-0 w-full z-50">
+        <div class="container mx-auto flex justify-between items-center px-6">
+            <a href="#hero" class="text-3xl font-bold text-teal-400 hover:text-teal-300 transition-colors">
+                Shree Harini A.
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="text-white hover:text-teal-400 transition-colors">About</a>
+                <a href="#portfolio" class="text-white hover:text-teal-400 transition-colors">Portfolio</a>
+                <a href="#skills" class="text-white hover:text-teal-400 transition-colors">Skills</a>
+                <a href="#contact" class="text-white hover:text-teal-400 transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="flex items-center justify-center h-screen text-center bg-cover bg-center" style="background-image: url('Screenshot\ 2025-08-21\ 122811.png');">
+        <div class="bg-black bg-opacity-50 p-8 md:p-12 rounded-lg fade-in">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-4">
+                Creative Front-End by Shree Harini A.
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-200">
+                Crafting visually compelling and interactive web experiences.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main content container with padding -->
+    <main class="container mx-auto px-4 py-16">
+
+        <!-- About Section -->
+        <section id="about" class="py-20 fade-in">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl font-bold text-teal-400 mb-6">About Me</h2>
+                <p class="text-xl text-gray-300">
+                    Hello! I'm Shree Harini A., a fourth-year B.E. CSE student at Sathyabama University with a strong passion for front-end development. I love turning creative ideas into functional and beautiful user interfaces. I have a solid foundation in HTML, CSS, JavaScript, Python, and Java, as well as an understanding of machine learning basics. My goal is to build projects that are both user-friendly and aesthetically pleasing.
+                </p>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-20 fade-in">
+            <h2 class="text-4xl font-bold text-center text-teal-400 mb-12">My Work</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project Card 1: Apartment Management System -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2 fade-in">
+                    <img src="https://placehold.co/600x400/3182CE/EBF8FF?text=Apartment+Management+System" alt="Apartment Management System" class="rounded-md mb-4 w-full h-auto">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Apartment Management System</h3>
+                    <p class="text-gray-400">A full-stack project serving as a portal for residents and admins with features like rent payment, maintenance requests, account management, and visitor tracking.</p>
+                </div>
+
+                <!-- Project Card 2: Cryptic Quiz -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2 fade-in">
+                    <img src="https://placehold.co/600x400/48BB78/F0FFF4?text=Cryptic+Quiz" alt="Cryptic Quiz" class="rounded-md mb-4 w-full h-auto">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Cryptic Quiz</h3>
+                    <p class="text-gray-400">A fun, interactive game with puzzles and riddles across three rounds. It provides hints for each question and plays a 'ding' sound for correct answers and a 'buzzer' for incorrect ones.</p>
+                </div>
+
+                <!-- Project Card 3: Perfume Website -->
+                <div class="bg-gray-800 p-6 rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-300 transform hover:-translate-y-2 fade-in">
+                    <img src="https://placehold.co/600x400/9F7AEA/F3E8FF?text=Perfume+Website" alt="Perfume Website" class="rounded-md mb-4 w-full h-auto">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Perfume Website</h3>
+                    <p class="text-gray-400">A modern e-commerce website designed to showcase and sell various perfumes with an elegant and clean user interface.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 fade-in">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl font-bold text-teal-400 mb-6">Skills & Tools</h2>
+                <div class="flex flex-wrap justify-center gap-4 text-white">
+                    <span class="bg-gray-700 px-4 py-2 rounded-full font-semibold">HTML</span>
+                    <span class="bg-gray-700 px-4 py-2 rounded-full font-semibold">CSS</span>
+                    <span class="bg-gray-700 px-4 py-2 rounded-full font-semibold">JavaScript</span>
+                    <span class="bg-gray-700 px-4 py-2 rounded-full font-semibold">Python</span>
+                    <span class="bg-gray-700 px-4 py-2 rounded-full font-semibold">Java</span>
+                    <span class="bg-gray-700 px-4 py-2 rounded-full font-semibold">UI/UX Design</span>
+                    <span class="bg-gray-700 px-4 py-2 rounded-full font-semibold">Machine Learning Basics</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 fade-in">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-4xl font-bold text-center text-teal-400 mb-12">Get In Touch</h2>
+                <form id="contact-form" class="bg-gray-800 p-8 rounded-lg shadow-xl">
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-300 mb-2">Name</label>
+                        <input type="text" id="name" name="name" class="w-full bg-gray-700 text-white p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-400" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-300 mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="w-full bg-gray-700 text-white p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-400" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-300 mb-2">Message</label>
+                        <textarea id="message" name="message" rows="5" class="w-full bg-gray-700 text-white p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-400" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-teal-500 text-white font-bold py-3 rounded-md hover:bg-teal-600 transition-colors">
+                        Send Message
+                    </button>
+                    <!-- A simple message box to display success or error messages -->
+                    <div id="message-box" class="mt-4 p-4 rounded-md text-center hidden"></div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-6 text-center text-gray-500">
+        <p>&copy; 2024 Shree Harini A. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript for dynamic features -->
+    <script>
+        // Intersection Observer for fade-in animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.fade-in');
+
+            const observerOptions = {
+                root: null, // use the viewport as the root
+                rootMargin: '0px',
+                threshold: 0.2 // trigger when 20% of the element is visible
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        // Stop observing once the element is visible
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+
+        // Contact Form Submission (simulated)
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            // Prevent the default form submission behavior
+            event.preventDefault();
+
+            // Get the form and message box elements
+            const form = event.target;
+            const messageBox = document.getElementById('message-box');
+
+            // Simulate form submission
+            try {
+                // In a real application, you would send this data to a server
+                console.log('Form submitted successfully!', {
+                    name: form.name.value,
+                    email: form.email.value,
+                    message: form.message.value
+                });
+
+                // Display a success message
+                messageBox.textContent = 'Thank you for your message! I will get back to you shortly.';
+                messageBox.classList.remove('bg-red-500', 'hidden');
+                messageBox.classList.add('bg-green-500', 'block');
+                form.reset(); // Clear the form
+            } catch (error) {
+                console.error('An error occurred during form submission:', error);
+                // Display an error message
+                messageBox.textContent = 'Oops! Something went wrong. Please try again later.';
+                messageBox.classList.remove('bg-green-500', 'hidden');
+                messageBox.classList.add('bg-red-500', 'block');
+            }
+        });
+    </script>
+</body>
+</html>
